@@ -1,4 +1,4 @@
-# DevOps Task Manager
+# Task Manager
 
 A practical project for learning Git and Docker.
 
