@@ -6,3 +6,9 @@ A practical project for learning Git and Docker.
 - Task Management
 - Add Tasks
 - Delete Tasks
+
+## Technologies
+- Python
+- Flask
+- Git
+- GitHub
